@@ -1,13 +1,15 @@
 :root {
   /* Colors */
-  --primary-color: #37237b;
-  --primary-hover: #4c3f79;
-  --background: #191823;
-  --secoundaryBackground: #342b61;
-  --text-primary: #efecec;
-  --text-secondary: #c3b9b9;
-  --border-color: #231236;
-  --light: #a292b2;
+  --button-color: #982b2b;
+  --button-hover: #d72c2c;
+  --background: #ffffff;
+  --secoundaryBackground: #efeaea;
+  --nav-background: #d2d2d2;
+  --text-primary: #221c1c;
+  --text-secondary: #7e7e7e;
+  --text-button: #fff;
+  --border-color: #c8c8c8;
+  --light: #ab8279;
 
   /* Spacing */
   --spacing-sm: 0.5rem;
@@ -78,15 +80,15 @@ textarea::placeholder {
 input:focus,
 textarea:focus {
   outline: none;
-  border-color: var(--primary-color);
+  border-color: var(--button-color);
 }
 
 button {
   width: 100%;
   padding: var(--spacing-md);
   margin: var(--spacing-sm) 0;
-  background: var(--primary-color);
-  color: var(--text-secondary);
+  background: var(--button-color);
+  color: var(--text-button);
   border: none;
   border-radius: var(--radius);
   font-size: 1rem;
@@ -96,7 +98,7 @@ button {
 }
 
 button:hover {
-  background: var(--primary-hover);
+  background: var(--button-hover);
 }
 
 /* Responsive */

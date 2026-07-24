@@ -2,9 +2,13 @@
 
 /* header */
 header {
-  background: var(--secoundaryBackground);
   padding: var(--spacing-lg);
-  border-bottom: 1px solid var(--border-color);
+  border-bottom: 3px solid;
+  border-image: linear-gradient(90deg, #ff0000, #ff7f00, #ffff00, #00ff00, #0000ff, #4b0082, #8b00ff) 1;
+}
+
+header, footer {
+  background: var(--nav-background);
 }
 
 .headerContent {
@@ -32,16 +36,20 @@ nav a {
 }
 
 nav a:hover {
-  color: var(--primary-color);
-  background: var(--background);
+  color: var(--button-color);
+}
+
+nav {
+  border-bottom: 3px solid;
+  border-image: linear-gradient(90deg, #ff0000, #ff7f00, #ffff00, #00ff00, #0000ff, #4b0082, #8b00ff) 1;
 }
 
 /* footer */
 footer {
-  background: var(--secoundaryBackground);
   padding: var(--spacing-xl);
   margin-top: var(--spacing-2xl);
-  border-top: 1px solid var(--border-color);
+  border-top: 3px solid;
+  border-image: linear-gradient(90deg, #ff0000, #ff7f00, #ffff00, #00ff00, #0000ff, #4b0082, #8b00ff) 1;
   text-align: center;
 }
 
@@ -64,5 +72,5 @@ footer {
 }
 
 .footerLinks a:hover {
-  color: var(--primary-color);
+  color: var(--button-color);
 }
